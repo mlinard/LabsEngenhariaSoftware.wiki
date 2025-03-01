@@ -2,16 +2,16 @@
 
 ## ✨ Página Inicial
 
-**Nome do Projeto:** LabEngenhariaSoftware *(ou outro nome a ser definido pelo grupo)*  
+**Nome do Projeto:* *(o a ser definido pelo grupo)*  
 **Descrição:** Aplicativo acadêmico para catalogação e avaliação de jogos, inspirado no Letterboxd. Permite que usuários adicionem, avaliem e comentem jogos.
 
 ## 🔄 Equipe do Projeto
 
-- **[Nome do integrante 1]** - Frontend
-- **[Nome do integrante 2]** - Backend e Banco de Dados
-- **[Nome do integrante 3]** - UX/UI
-- **[Seu nome]** - Testes, Documentação e Integração
-- **[Nome do integrante 5]** - Gestão do Projeto
+- **[Vitor]** - Frontend
+- **[Leonardo]** - Backend e Banco de Dados
+- **[Felipe]** - Design e Experiência do Usuário
+- **[Marcello]** - Testes, Documentação e Integração
+
 
 ## 🔄 Regras do Projeto
 
@@ -26,10 +26,10 @@
 
 ## 🛠 Tecnologias Utilizadas *(Sugestão, pode ser alterado pelo grupo)*
 
-- **Frontend:** React *(Confirmar?)*
-- **Backend:** *[Definir: Node.js, Django, etc.]*
-- **Banco de Dados:** PostgreSQL *(ou outro a definir?)*
-- **Hospedagem:** *[Definir: Heroku, Vercel, Render, etc.]*
+- **Frontend:* *(a definir)*
+- **Backend:* *(a definir)*
+- **Banco de Dados:** *(a definir)*
+- **Hospedagem:*** *(a definir)*
 
 ## 📊 Estrutura do Projeto
 
