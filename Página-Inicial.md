@@ -4,6 +4,8 @@
 
 **Nome do Projeto:* *(o a ser definido pelo grupo)*  
 **Descrição:** Aplicativo acadêmico para catalogação e avaliação de jogos, inspirado no Letterboxd. Permite que usuários adicionem, avaliem e comentem jogos.
+**Link da Jornada de Ideação: https://miro.com/app/board/uXjVIcDnohw=/**
+**Link do video explacativo do tema: **
 
 ## 🔄 Equipe do Projeto
 
